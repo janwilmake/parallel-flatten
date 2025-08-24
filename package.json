@@ -1,0 +1,5 @@
+{
+  "name": "parallel-flatten",
+  "main": "flatten.js",
+  "version": "0.0.1"
+}
